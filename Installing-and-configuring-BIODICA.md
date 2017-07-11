@@ -10,7 +10,7 @@ If a computer has an installed MATLAB, then one can specify the following option
 
     MATLABFolder = C:\Matlab\bin
 
-manually, or, through the GUI interface:
+manually, or, through GUI interface:
 
 <img src="https://raw.githubusercontent.com/LabBandSB/BIODICA/master/doc/images/setMatlabFolder.png"/>
 
@@ -34,7 +34,7 @@ After, the option *UseDocker* should be set to *true* in the config file
 
     UseDocker = true
 
-manually, or, through the GUI interface:
+manually, or, through GUI interface:
 
 <img src="https://raw.githubusercontent.com/LabBandSB/BIODICA/master/doc/images/setUsingDocker.png"/>
 
