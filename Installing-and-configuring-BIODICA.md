@@ -12,6 +12,8 @@ If a computer has an installed MATLAB, then one can specify the following option
 
 manually, or, through the GUI interface:
 
+<img src="https://raw.githubusercontent.com/LabBandSB/BIODICA/master/doc/images/setMatlabFolder.png"/>
+
 
 
 ### Using MATLAB RunTime (Windows or Linux)
