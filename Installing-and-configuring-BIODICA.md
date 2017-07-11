@@ -8,7 +8,7 @@ There are 3 ways of running the MATLAB code from BIODICA:
 
 If a computer has an installed MATLAB, then one can specify the following option in the <a href="https://github.com/LabBandSB/BIODICA/blob/master/config">config</a> file (path to MATLAB bin folder), e.g.
 
-    MATLABFolder = C:/Matlab/bin
+    MATLABFolder = C:\Matlab\bin
 
 manually, or, through the GUI interface:
 
