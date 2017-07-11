@@ -14,8 +14,6 @@ manually, or, through the GUI interface:
 
 <img src="https://raw.githubusercontent.com/LabBandSB/BIODICA/master/doc/images/setMatlabFolder.png"/>
 
-
-
 ### Using MATLAB RunTime (Windows or Linux)
 
 This option is automatically considered if the *MATLABFolder* option in the *config* file is left empty and *UseDocker* option is set to *false*.
@@ -38,5 +36,6 @@ After, the option *UseDocker* should be set to *true* in the config file
 
 manually, or, through the GUI interface:
 
+<img src="https://raw.githubusercontent.com/LabBandSB/BIODICA/master/doc/images/setUsingDocker.png"/>
 
 Note that *docker* can be used under Windows only starting from <a href="https://www.microsoft.com/store/b/windows">Windows 10 Professional</a> version.
