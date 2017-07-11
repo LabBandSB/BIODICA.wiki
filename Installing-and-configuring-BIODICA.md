@@ -14,7 +14,7 @@ manually, or, through the GUI interface:
 
 
 
-###Using MATLAB RunTime (Windows or Linux)
+### Using MATLAB RunTime (Windows or Linux)
 
 This option is automatically considered if the *MATLABFolder* option in the *config* file is left empty and *UseDocker* option is set to *false*.
 
@@ -24,7 +24,7 @@ Windows: <a href="https://fr.mathworks.com/supportfiles/downloads/R2015a/deploym
 
 Linux: <a href="https://fr.mathworks.com/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip">Link to the corresponding version of MATLAB Runtime (version 8.1, 64 bit)</a>
 
-###Using Docker
+### Using Docker
 
 In order to avoid configuring MATLAB RunTime, an easier solution is use *docker*. In this case, <a href="https://www.docker.com/">docker</a> must be installed on the computer, and you should be able to execute from command line
 
