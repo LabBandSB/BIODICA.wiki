@@ -4,7 +4,7 @@ Here we provide details on the most sensitive step of BIODICA configuration, spe
 
 There are 3 ways of running the MATLAB code from BIODICA:
 
-###Using MATLAB installation
+### Using MATLAB installation
 
 If a computer has an installed MATLAB, then one can specify the following option in the <a href="https://github.com/LabBandSB/BIODICA/blob/master/config">config</a> file (path to MATLAB bin folder), e.g.
 
