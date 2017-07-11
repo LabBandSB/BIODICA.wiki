@@ -1,6 +1,6 @@
-To install BIODICA, follow the instructions from <a href="https://github.com/LabBandSB/BIODICA/blob/master/README.md">README</a> file.
+To install and launch BIODICA GUI or in command line, follow the instructions from <a href="https://github.com/LabBandSB/BIODICA/blob/master/README.md">README</a> file.
 
-The most sensitive step of BIODICA configuration is specifying the way to execute the MATLAB fastICA code which performs multiple runs of ICA computation, and perform the component stability analysis.
+Here we provide details on the most sensitive step of BIODICA configuration, specifying the way to execute the MATLAB fastICA code (which performs multiple runs of ICA computation, and perform the component stability analysis).
 
 There are 3 ways of running the MATLAB code from BIODICA:
 
